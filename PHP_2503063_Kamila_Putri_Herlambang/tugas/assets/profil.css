@@ -1,0 +1,17 @@
+ .tabel-profil td, .tabel-profil th {
+    border-color: #444 !important;
+  }
+  .tabel-profil .kolom-kiri {
+    background: #12122a !important;
+    color: #ff8906 !important;
+    font-weight: 600;
+    width: 30%;
+  }
+  .tabel-profil .kolom-kanan {
+    background: #12122a !important;
+    color: #ffffff !important;
+  }
+  .tabel-profil thead th {
+    background: #ff8906 !important;
+    color: #000 !important;
+  }

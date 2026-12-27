@@ -1,0 +1,53 @@
+ body {
+      font-family: 'Nunito', sans-serif;
+      background-color: #0f0e17;
+      color: #fffffe;
+    }
+    .navbar-brand {
+      font-family: 'Bangers', cursive;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      color: #ff8906 !important;
+    }
+    .nav-link {
+      color: #fffffe !important;
+      font-weight: 600;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: #ff8906 !important;
+    }
+    .navbar {
+      background-color: #1a1a2e !important;
+      border-bottom: 3px solid #ff8906;
+    }
+    h1, h2, h3 {
+      font-family: 'Bangers', cursive;
+      letter-spacing: 1px;
+    }
+    .btn-orange {
+      background-color: #ff8906;
+      color: #0f0e17;
+      font-weight: 700;
+      border: none;
+    }
+    .btn-orange:hover {
+      background-color: #e07800;
+      color: #0f0e17;
+    }
+    .card {
+      background-color: #1a1a2e;
+      border: 1px solid #333;
+      color: #fffffe;
+    }
+    .card:hover {
+      border-color: #ff8906;
+      transition: 0.3s;
+    }
+    footer {
+      background-color: #1a1a2e;
+      border-top: 3px solid #ff8906;
+      padding: 20px 0;
+      text-align: center;
+      margin-top: 60px;
+      color: #aaa;
+    }
